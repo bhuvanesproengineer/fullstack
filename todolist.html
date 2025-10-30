@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo Dashboard</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://kit.fontawesome.com/5c289edfb5.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="todolist.css">
+</head>
+<body>
+    <div class="todos-bg-container" id="todoMainpage">
+        <!-- Todo Section -->
+        <div id="todoContainer">
+            <div class="container">
+                <div class="todo-dashboard-container">
+                    <h1 class="todos-heading">TodosApplication</h1>
+                    <button class="add-todo-button" id="dashboardBtn">Dashboard</button>
+                </div>
+
+                <h1 class="create-task-heading">Create <span class="create-task-heading-subpart">Task</span></h1>
+                <input type="text" id="todoUserInput" class="todo-user-input" placeholder="Enter the Task" />
+                <button class="add-todo-button" id="addBtn">Add</button>
+
+                <h1 class="todo-items-heading">My <span class="todo-items-heading-subpart">Tasks</span></h1>
+                <ul class="todo-items-container" id="todoItemsContainer"></ul>
+
+                <button class="add-todo-button" id="newDayBtn">New Day</button>
+            </div>
+        </div>
+
+    </div>
+ <!-- Dashboard Section -->
+  <div id="dashboardContainer" class="hidden">
+            <h1 class="dashboard-h">Personal Progress Dashboard</h1>
+            <div class="chart-container">
+                <div class="barchart-container">
+                    <h2>Daily Progress Breakdown</h2>
+                    <canvas id="barchart"></canvas>
+                    <div id="chart-buttons">
+                        <button id="prevBtn">Previous</button>
+                        <button id="nextBtn">Next</button>
+                    </div>
+                </div>
+                <div class="piechart-container">
+                    <h2>Progress Distribution by Level</h2>
+                    <canvas id="piechart"></canvas>
+                </div>
+            </div>
+
+            <div class="linechart-card">
+                <h1>Daily Progress Trend</h1>
+                <canvas id="line-chart"></canvas>
+            </div>
+            <div class="backBtn-container">
+                <button class="backBtn" id="backBtn">Back</button>
+            </div>
+             
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="todoList.js"></script>
+    
+</body>
+</html>
